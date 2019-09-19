@@ -1,6 +1,3 @@
-2.5D Mystery Game (Adventure Storyline or linear with levels) with the Fear Thermometer and stuff
-(Dark Game)
-
 # Location: H823 at the School Laboratory
 ### Date: Thursday September 19th, 2019 (19/09/2019)
 ### Time: 3:00 PM - 3:45 PM
