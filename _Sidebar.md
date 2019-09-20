@@ -3,6 +3,7 @@
 
 2. **Week Two**
 * [Meeting: 1](Meeting-1)
+* [GDD: Game Design Document](https://docs.google.com/document/d/1Uq10JFSeXWqJQodF1FHHxJjPbXP5tUx2i5NwYSuZ-Io)
 
 3. **Week Three**
 *
