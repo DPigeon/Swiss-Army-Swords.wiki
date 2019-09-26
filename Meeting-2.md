@@ -9,7 +9,7 @@
 <u>Action Item</u>:
 1. Come up with gameplay mechanics and elements (sword ideas)
 
-<u>Other</u>:<br/>
+<u>Other</u>:<br/><br/>
 New game ideas:
 * 2D
 * Side-scrolling puzzle platformer
