@@ -7,7 +7,7 @@
 * [Meeting 1](Meeting-1)
 
 3. **Week Three**
-*
+* [Meeting 2](Meeting-2)
 
 4. **Week Four**
 *
