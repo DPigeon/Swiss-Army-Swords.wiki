@@ -1,4 +1,5 @@
 [Game Design Document](https://docs.google.com/document/d/1Uq10JFSeXWqJQodF1FHHxJjPbXP5tUx2i5NwYSuZ-Io)
+[Game Ideas](https://docs.google.com/document/d/13qF9KbEoq5vhga9m_NLmFIgnljaSG0b3zZoD1oPPFJ0)
 
 1. **Week One**
 * Creating the team
