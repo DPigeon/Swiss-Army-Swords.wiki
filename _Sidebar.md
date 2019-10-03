@@ -18,6 +18,17 @@
 * [Meeting 5](Meeting-5)
 
 5. **Week Five**
-* 
 
 6. **Week Six**
+
+7. **Week Seven**
+
+8. **Week Eight**
+
+9. **Week Nine**
+
+10. **Week Ten**
+
+11. **Week Eleven**
+
+12. **Week Twelve**
