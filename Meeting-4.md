@@ -1,5 +1,5 @@
 # Location: H building 7 floor
-### Date: Tuesday October 10th, 2019 (01/10/2019)
+### Date: Tuesday October 1st, 2019 (01/10/2019)
 ### Time: 3:10 PM - 4:15 PM,
 ### Attendees: David, Maude, Patrick, Dan & Kevin
 <u>Agenda</u>:
