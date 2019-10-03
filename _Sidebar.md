@@ -17,6 +17,7 @@
 * [Meeting 4](Meeting-4)
 * [Meeting 5](Meeting-5)
 * [Meeting 6](Meeting-6)
+* [Meeting 7](Meeting-7)
 
 5. **Week Five**
 
