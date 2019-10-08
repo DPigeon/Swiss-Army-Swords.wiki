@@ -21,6 +21,7 @@
 * [Meeting 8](Meeting-8)
 
 5. **Week Five**
+* [Meeting 9](Meeting-9)
 
 6. **Week Six**
 
