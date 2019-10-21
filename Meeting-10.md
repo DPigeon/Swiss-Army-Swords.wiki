@@ -1,7 +1,7 @@
 # Location: Discord
-### Date: Thursday October 6th, 2019 (06/10/2019)
-### Time: 9:10 PM 
-### Attendees: David, Maude & Kevin
+### Date: Thursday October 20th, 2019 (20/10/2019)
+### Time: 9:10 PM - 10:00 PM
+### Attendees: David, Maude, Dan & Kevin
 <u>Agenda</u>:
 1. Talk about feedback critiques
 2. Discuss the next steps to continue the development and begin
@@ -10,6 +10,8 @@
  -
 
 <u>Other</u>:<br/><br/>
+
+For Tuesday: Find ideas for
 - mana is weird/unclear
 - will there be enemies or not
 - Swords may need to have an "attack" ability as well
@@ -20,4 +22,6 @@
 - guitar sword best sword
 my takeaway: focus on story and level design
 
-- Meeting next week
+Watch this video [here](https://learn.unity.com/tutorial/recorded-video-session-2d-world-building-w-tilemap-cinemachine#5c7f8528edbc2a002053b6af).
+
+- Meeting Tuesday October 22nd
