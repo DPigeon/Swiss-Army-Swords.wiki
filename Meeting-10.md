@@ -10,6 +10,14 @@
  -
 
 <u>Other</u>:<br/><br/>
-- Rethink about: Mana Bar, Story (why we collect swords), resource management
+- mana is weird/unclear
+- will there be enemies or not
+- Swords may need to have an "attack" ability as well
+    -> (my opinion to add: I think this is particularily important, since we're combining the idea that a sword is a traditional "weapon" as well as a "key")
+- needs a good story
+- player needs to know they failed
+- the quality of puzzles is the key to have this game work and not be a piece of poopoo
+- guitar sword best sword
+my takeaway: focus on story and level design
 
 - Meeting next week
