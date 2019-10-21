@@ -10,6 +10,6 @@
  -
 
 <u>Other</u>:<br/><br/>
-- Rethink about: Mana Bar, Story (why we collect swords) 
+- Rethink about: Mana Bar, Story (why we collect swords), resource management
 
 - Meeting next week
