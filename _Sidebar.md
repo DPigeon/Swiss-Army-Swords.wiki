@@ -25,10 +25,10 @@
 
 6. **Week Six**
 * [Meeting 10](Meeting-10)
-* [Meeting 11](Meeting-11)
-* [Meeting 12](Meeting-12)
 
 7. **Week Seven**
+* [Meeting 11](Meeting-11)
+* [Meeting 12](Meeting-12)
 
 8. **Week Eight**
 
