@@ -1,5 +1,5 @@
 # Location: Discord
-### Date: Thursday October 20th, 2019 (20/10/2019)
+### Date: Wednesday October 16th, 2019 (16/10/2019)
 ### Time: 9:10 PM - 10:00 PM
 ### Attendees: David, Maude, Dan & Kevin
 <u>Agenda</u>:
