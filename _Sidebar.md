@@ -2,6 +2,7 @@
 * [Game Design Document](https://docs.google.com/document/d/1Uq10JFSeXWqJQodF1FHHxJjPbXP5tUx2i5NwYSuZ-Io)
 * [Game Ideas](https://docs.google.com/document/d/13qF9KbEoq5vhga9m_NLmFIgnljaSG0b3zZoD1oPPFJ0)
 * [Proposal Presentation](https://docs.google.com/presentation/d/1DByOGjbbXrqOM1J5Ry9Cg7W3FrtFWZ_Nh9B_X1xllkk)
+* [In Progress Presentation](https://docs.google.com/presentation/d/1fL_W4aFXio0cewjfZmy4EycBQExgLEGdkPSXyy8lmSk)
 
 1. **Week One**
 * Creating the team
