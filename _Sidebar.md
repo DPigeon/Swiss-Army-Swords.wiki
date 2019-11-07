@@ -33,6 +33,7 @@
 
 8. **Week Eight**
 * [Meeting 13](Meeting-13)
+* [Meeting 14](Meeting-14)
 
 9. **Week Nine**
 
