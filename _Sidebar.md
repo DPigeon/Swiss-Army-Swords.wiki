@@ -3,6 +3,7 @@
 * [Game Ideas](https://docs.google.com/document/d/13qF9KbEoq5vhga9m_NLmFIgnljaSG0b3zZoD1oPPFJ0)
 * [Proposal Presentation](https://docs.google.com/presentation/d/1DByOGjbbXrqOM1J5Ry9Cg7W3FrtFWZ_Nh9B_X1xllkk)
 * [In Progress Presentation](https://docs.google.com/presentation/d/1fL_W4aFXio0cewjfZmy4EycBQExgLEGdkPSXyy8lmSk)
+* [Final Presentation](https://docs.google.com/presentation/d/1MIsfIuAu7RLpPm1TnB60DQmV6SbgjDA3EZzEuIcOOvY/edit#slide=id.p)
 
 1. **Week One**
 * Creating the team
