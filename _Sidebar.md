@@ -40,7 +40,9 @@
 * [Meeting 15](Meeting-15)
 
 10. **Week Ten**
+* [Meeting 16](Meeting-16)
 
 11. **Week Eleven**
+* [Meeting 17](Meeting-17)
 
 12. **Week Twelve**
