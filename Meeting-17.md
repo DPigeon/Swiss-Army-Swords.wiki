@@ -16,4 +16,4 @@
 
 <u>Other</u>:<br/><br/>
 
-- Next scrum meeting this Tuesday
+- Next scrum meeting this Thursday
